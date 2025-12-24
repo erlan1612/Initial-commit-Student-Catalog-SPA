@@ -1,0 +1,28 @@
+/* Minimal global styles for Student Catalog SPA */
+
+/* 1) Box-sizing reset */
+*, *::before, *::after { box-sizing: border-box; }
+
+/* 2) Fade-in animation for smooth appearance of cards/items */
+@keyframes fadeIn {
+	from { opacity: 0; transform: translateY(6px); }
+	to { opacity: 1; transform: none; }
+}
+.fade-in { animation: fadeIn .28s ease both; }
+
+/* 3) Custom utility classes */
+.cursor-pointer { cursor: pointer; }
+.shadow-sm { box-shadow: 0 .125rem .25rem rgba(0,0,0,.075) !important; }
+
+/* 4) Responsive images / adaptive styles */
+.img-responsive, img.responsive, .card-img-top { max-width: 100%; height: auto; display: block; }
+img.card-img-top { object-fit: cover; }
+
+/* Small tweak: slightly smaller images on extra-small screens */
+@media (max-width: 576px) {
+	img.card-img-top { max-height: 220px; }
+}
+
+/* keep page margin minimal; Bootstrap handles the rest */
+body { margin: 0; }
+
